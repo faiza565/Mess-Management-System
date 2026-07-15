@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AbsenteeMark.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddEditUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddMenuItemForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminComplaintsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminMonthlyBillForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminReportsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BreakfastItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChefAttendanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChefDasboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChefNotificationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChefPendingOrdersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DayBoxPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="DessertsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DinnerItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ExtraServices.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FeedbackForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ForgotPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LunchItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageUsersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MonthlyAttendance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MonthlyBillForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotificationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RoundedPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UserDasboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewAbsentStudentsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewMenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewPendingOrdersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
